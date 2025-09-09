@@ -1,0 +1,60 @@
+error detected: 000000 
+Version: 0.27h @Win
+Microsoft Windows NT 10.0.19043.0
+// ======================
+SCENE TITLE AWAKEN 
+Load Event Lang: zh-cn
+オプションの読み込みを開始
+オプションの読み込みを開始
+DOJO ポーズの指定先が存在しない: [noel_dojo].noeldrill
+title scene disposed
+SCENE GAME AWAKEN
+<<Read SVD SVD From: 62
+Load Event Lang: zh-cn
+Current TX Family: zh-cn
+EV::start - __INITG line:0
+EV::end - __INITG
+EV::start - __INITG line:0
+EV::end - __INITG
+EV::start - __INITM2D line:0
+EV::end - __INITM2D
+全てのマップを再構築
+map_open:: forest_01
+assign: Noel
+assign: ExitL_mush_01
+assign: ExitR_slash01
+assign: ExitT_tttb
+assign: ExitB_secr
+EV::start - __INITNEWGAME line:0
+EV::end - __INITNEWGAME
+assign: bench__obj__obj/bench.png__33.41071_13.67857
+M2EventContainer::reload - コマンドの再読み込みを実行:forest_01  
+map_close:: forest_01
+map_open:: forest_wood_slash
+assign: Noel
+assign: ExitT_windc
+assign: ExitR_hirobat
+assign: ExitL_slash01
+assign: Layer_Supply_onion_G0
+assign: _LP_Ev_Ev_board
+M2EventContainer::reload - コマンドの再読み込みを実行:forest_wood_slash  
+skill_difficulty_restrict is 1
+Opened summoner reader: forest_wood_slash
+assign: MUSH_0_0
+assign: UNI_0_1
+assign: MUSH_0_2
+assign: UNI_0_3
+assign: UNI_0_4
+assign: NoelCane
+assign: NoelCane
+assign: NoelCane
+assign: UNI_0_5
+assign: UNI_0_6
+assign: NoelCane
+assign: NoelCane
+assign: NoelCane
+assign: NoelCane
+FULLSCREEN TO True
+FULLSCREEN TO True
+Summoner forest_wood_slash is closed
+全てのマップを再構築

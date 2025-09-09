@@ -1,0 +1,57 @@
+Mono path[0] = 'Z:/home/yuioto/Documents/apps/YbOlGAkZ_Win ver027h/Win ver027/AliceInCradle_ver027/AliceInCradle_Data/Managed'
+Mono config path = 'Z:/home/yuioto/Documents/apps/YbOlGAkZ_Win ver027h/Win ver027/AliceInCradle_ver027/MonoBleedingEdge/etc'
+Initialize engine version: 2020.3.30f1 (1fb1bf06830e)
+[Subsystems] Discovering subsystems at path Z:/home/yuioto/Documents/apps/YbOlGAkZ_Win ver027h/Win ver027/AliceInCradle_ver027/AliceInCradle_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: ATI Radeon HD 5600 Series (ID=0x68d8)
+    Vendor:   
+    VRAM:     4096 MB
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.332 seconds
+<RI> Initializing input.
+New input system (experimental) initialized
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 1.103900 ms
+Unloading 6 Unused Serialized files (Serialized files now loaded: 17)
+UnloadTime: 10.891300 ms
+
+Unloading 46 unused Assets to reduce memory usage. Loaded Objects now: 2367.
+Total: 62.634900 ms (FindLiveObjects: 0.259200 ms CreateObjectMapping: 0.084300 ms MarkObjects: 62.000600 ms  DeleteObjects: 0.288600 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 34)
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 3795.
+Total: 61.844000 ms (FindLiveObjects: 0.200900 ms CreateObjectMapping: 0.075700 ms MarkObjects: 61.457500 ms  DeleteObjects: 0.108400 ms)
+
+Unloading 1 Unused Serialized files (Serialized files now loaded: 40)
+
+Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 4310.
+Total: 70.922300 ms (FindLiveObjects: 0.354200 ms CreateObjectMapping: 0.130500 ms MarkObjects: 70.187400 ms  DeleteObjects: 0.248200 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 43)
+
+Unloading 5 unused Assets to reduce memory usage. Loaded Objects now: 4187.
+Total: 98.856900 ms (FindLiveObjects: 1.034600 ms CreateObjectMapping: 0.109200 ms MarkObjects: 97.600800 ms  DeleteObjects: 0.110500 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 44)
+
+Unloading 0 unused Assets to reduce memory usage. Loaded Objects now: 4321.
+Total: 149.654600 ms (FindLiveObjects: 1.958500 ms CreateObjectMapping: 0.250000 ms MarkObjects: 147.371000 ms  DeleteObjects: 0.071400 ms)
+
+Unloading 0 Unused Serialized files (Serialized files now loaded: 48)
+
+Unloading 18 unused Assets to reduce memory usage. Loaded Objects now: 4241.
+Total: 102.648100 ms (FindLiveObjects: 0.492700 ms CreateObjectMapping: 0.125800 ms MarkObjects: 101.842600 ms  DeleteObjects: 0.185200 ms)
+
+Setting up 8 worker threads for Enlighten.
+  Thread -> id: 254 -> priority: 1 
+  Thread -> id: 258 -> priority: 1 
+  Thread -> id: 25c -> priority: 1 
+  Thread -> id: 260 -> priority: 1 
+  Thread -> id: 264 -> priority: 1 
+  Thread -> id: 268 -> priority: 1 
+  Thread -> id: 26c -> priority: 1 
+  Thread -> id: 270 -> priority: 1 
